@@ -1,0 +1,44 @@
+{
+  "benchmark": "GHZ Tetrahedral Correction",
+  "simulator": "braket_local_sv",
+  "shots": 10000,
+  "delta_rad": 0.05049237526019584,
+  "chi_pc": 0.946,
+  "results": [
+    {
+      "n_qubits": 4,
+      "fidelity_standard": 1.0,
+      "fidelity_corrected": 1.0,
+      "genuine_entanglement_std": true,
+      "genuine_entanglement_cor": true
+    },
+    {
+      "n_qubits": 8,
+      "fidelity_standard": 1.0,
+      "fidelity_corrected": 1.0,
+      "genuine_entanglement_std": true,
+      "genuine_entanglement_cor": true
+    },
+    {
+      "n_qubits": 12,
+      "fidelity_standard": 1.0,
+      "fidelity_corrected": 1.0,
+      "genuine_entanglement_std": true,
+      "genuine_entanglement_cor": true
+    },
+    {
+      "n_qubits": 16,
+      "fidelity_standard": 1.0,
+      "fidelity_corrected": 1.0,
+      "genuine_entanglement_std": true,
+      "genuine_entanglement_cor": true
+    },
+    {
+      "n_qubits": 20,
+      "fidelity_standard": 1.0,
+      "fidelity_corrected": 1.0,
+      "genuine_entanglement_std": true,
+      "genuine_entanglement_cor": true
+    }
+  ]
+}

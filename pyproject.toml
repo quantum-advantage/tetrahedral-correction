@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "tetrahedral-correction"
+version = "1.0.0"
+description = "Zero-overhead quantum error suppression via tetrahedral deficit correction. Hardware-validated +16.9% fidelity improvement."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [
+    {name = "Devin Phillip Davis", email = "devin@agiledefensesystems.com"},
+]
+keywords = [
+    "quantum-computing",
+    "quantum-error-correction",
+    "transpiler-pass",
+    "qiskit",
+    "amazon-braket",
+    "error-suppression",
+    "tetrahedral",
+    "fidelity-improvement",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.optional-dependencies]
+braket = ["amazon-braket-sdk>=1.60.0"]
+qiskit = ["qiskit>=1.0.0"]
+all = ["amazon-braket-sdk>=1.60.0", "qiskit>=1.0.0"]
+dev = ["pytest>=7.4.0", "amazon-braket-sdk>=1.60.0", "qiskit>=1.0.0"]
+
+[project.urls]
+Homepage = "https://github.com/ENKI-420/tetrahedral-correction"
+Documentation = "https://doi.org/10.5281/zenodo.18450507"
+Repository = "https://github.com/ENKI-420/tetrahedral-correction"
+Issues = "https://github.com/ENKI-420/tetrahedral-correction/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
